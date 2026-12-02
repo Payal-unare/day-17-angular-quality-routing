@@ -1,0 +1,23 @@
+<main>
+  @if (task) {
+    <h1>Task Details</h1>
+
+    <p>{{ task.description }}</p>
+
+    <label for="task-title">Task title</label>
+    <input
+      id="task-title"
+      name="task-title"
+      [(ngModel)]="editedTitle"
+    />
+
+    <p>Status: {{ task.completed ? 'Completed' : 'Pending' }}</p>
+
+    <button type="button" (click)="save()">Save Changes</button>
+
+    <a routerLink="/tasks">Back to Tasks</a>
+  } @else {
+    <h1>Task not found</h1>
+    <a routerLink="/tasks">Return to Tasks</a>
+  }
+</main>

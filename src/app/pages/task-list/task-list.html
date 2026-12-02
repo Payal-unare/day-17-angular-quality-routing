@@ -1,0 +1,21 @@
+<main>
+  <h1>CleanTech Tasks</h1>
+  <p>Manage and monitor environmental activities.</p>
+
+  <section aria-label="Task list">
+    @for (task of tasks; track task.id) {
+      <article>
+        <h2>{{ task.title }}</h2>
+        <p>{{ task.description }}</p>
+        <p>Status: {{ task.completed ? 'Completed' : 'Pending' }}</p>
+
+        <a
+          [routerLink]="['/tasks', task.id]"
+          [attr.aria-label]="'View details for ' + task.title"
+        >
+          View Details
+        </a>
+      </article>
+    }
+  </section>
+</main>

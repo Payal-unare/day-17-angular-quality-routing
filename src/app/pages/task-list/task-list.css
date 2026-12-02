@@ -1,0 +1,22 @@
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+article {
+  padding: 20px;
+  margin: 16px 0;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+a {
+  color: #176b4d;
+  font-weight: 600;
+}
+
+h1 {
+  color: #173d32;
+}
